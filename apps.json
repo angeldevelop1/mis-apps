@@ -15,11 +15,11 @@
     {
       "bundleIdentifier": "com.auditore.watchiptv",
       "developerName": "Ángel",
-      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/watchiptv-1.0/watchiptv-2026-11-17-v2.ipa",
+      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/watchiptv-1.1/watchiptv.ipa",
       "name": "watchiptv",
-      "size": 50489721,
-      "version": "1.0",
-      "versionDate": "2026-11-17",
+      "size": 50505212,
+      "version": "1.1",
+      "versionDate": "2026-11-28",
       "iconURL": "https://angeldevelop1.github.io/mis-apps/watchiptv.png",
       "icon": "https://angeldevelop1.github.io/mis-apps/watchiptv.png",
       "subtitle": "Tu IPTV en vivo, películas y series"
@@ -83,7 +83,6 @@
       "iconURL": "https://angeldevelop1.github.io/mis-apps/sinfonia.png",
       "icon": "https://angeldevelop1.github.io/mis-apps/sinfonia.png",
       "subtitle": "Radio de todo el mundo, con el Panda, Piolín y Don Cheto"
-
     }
   ],
   "identifier": "com.auditore.repo",
