@@ -27,11 +27,11 @@
     {
       "bundleIdentifier": "com.auditore.Octok",
       "developerName": "Ángel",
-      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/octokey-1.6/Octokey.ipa",
+      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/octokey-1.7/Octokey.ipa",
       "name": "Octok",
-      "size": 13437736,
-      "version": "1.6",
-      "versionDate": "2026-11-17",
+      "size": 10899973,
+      "version": "1.7",
+      "versionDate": "2026-11-29",
       "iconURL": "https://angeldevelop1.github.io/mis-apps/octok.png",
       "icon": "https://angeldevelop1.github.io/mis-apps/octok.png",
       "subtitle": "Teclado con predicciones flotantes"
