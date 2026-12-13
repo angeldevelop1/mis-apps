@@ -107,6 +107,18 @@
    "iconURL": "https://angeldevelop1.github.io/mis-apps/esferawatch.png",
    "icon": "https://angeldevelop1.github.io/mis-apps/esferawatch.png",
    "subtitle": "La Carátula Viva y las complicaciones para tu Apple Watch"
+  },
+  {
+   "bundleIdentifier": "com.auditore.Esfera",
+   "developerName": "Ángel",
+   "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/esfera-1.0/Esfera.ipa",
+   "name": "Esfera",
+   "size": 6590586,
+   "version": "1.0",
+   "versionDate": "2026-12-12",
+   "iconURL": "https://angeldevelop1.github.io/mis-apps/esfera.png",
+   "icon": "https://angeldevelop1.github.io/mis-apps/esfera.png",
+   "subtitle": "Tu taller de carátulas para el Apple Watch"
   }
  ],
  "identifier": "com.auditore.repo",
