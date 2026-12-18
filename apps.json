@@ -1,6 +1,18 @@
 {
   "apps": [
     {
+      "bundleIdentifier": "com.auditore.Argos",
+      "developerName": "Ángel",
+      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/argos-1.0/Argos.ipa",
+      "name": "Argos",
+      "size": 24349312,
+      "version": "1.0",
+      "versionDate": "2026-12-17",
+      "iconURL": "https://angeldevelop1.github.io/mis-apps/argos.png",
+      "icon": "https://angeldevelop1.github.io/mis-apps/argos.png",
+      "subtitle": "Visión por cámara que reconoce lo que te rodea"
+    },
+    {
       "bundleIdentifier": "com.auditore.Unisono",
       "developerName": "Ángel",
       "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/unisono-1.15/Unisono.ipa",
