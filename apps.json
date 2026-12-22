@@ -3,11 +3,11 @@
     {
       "bundleIdentifier": "com.auditore.Argos",
       "developerName": "Ángel",
-      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/argos-1.0/Argos.ipa",
+      "downloadURL": "https://github.com/angeldevelop1/mis-apps/releases/download/argos-1.1/Argos.ipa",
       "name": "Argos",
-      "size": 24349312,
-      "version": "1.0",
-      "versionDate": "2026-12-17",
+      "size": 40245610,
+      "version": "1.1",
+      "versionDate": "2026-12-21",
       "iconURL": "https://angeldevelop1.github.io/mis-apps/argos.png",
       "icon": "https://angeldevelop1.github.io/mis-apps/argos.png",
       "subtitle": "Visión por cámara que reconoce lo que te rodea"
